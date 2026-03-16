@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viral Studio – Creative Digital Agency</title>
+  <meta name="description" content="Viral Studio – Agency sáng tạo nội dung số tại Đà Nẵng. Social Media, Video Production, Branding & Performance Marketing." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVIGATION
+  ============================================================ -->
+  <nav class="nav" id="nav">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo">
+        <span class="logo-viral">Viral</span><span class="logo-studio">Studio</span>
+      </a>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#about">Về chúng tôi</a></li>
+        <li><a href="#services">Dịch vụ</a></li>
+        <li><a href="#works">Dự án</a></li>
+        <li><a href="#process">Quy trình</a></li>
+        <li><a href="#contact">Liên hệ</a></li>
+      </ul>
+      <a href="#contact" class="btn btn--primary nav__cta">Bắt đầu ngay</a>
+      <button class="nav__burger" id="navBurger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="glow glow--purple"></div>
+      <div class="glow glow--pink"></div>
+      <div class="grid-overlay"></div>
+      <canvas id="particleCanvas"></canvas>
+    </div>
+    <div class="hero__content">
+      <div class="hero__badge reveal">
+        <span class="badge-dot"></span>
+        Đà Nẵng · Digital Agency
+      </div>
+      <h1 class="hero__headline reveal">
+        Biến thương hiệu<br />
+        thành <span class="text-gradient">hiện tượng</span><br />
+        <span class="text-outline">viral</span>
+      </h1>
+      <p class="hero__sub reveal">
+        Chúng tôi kết hợp sáng tạo &amp; dữ liệu để xây dựng những chiến dịch digital
+        đột phá — từ nội dung đến hiệu suất.
+      </p>
+      <div class="hero__actions reveal">
+        <a href="#contact" class="btn btn--primary btn--lg">Nhận tư vấn miễn phí</a>
+        <a href="#works" class="btn btn--ghost btn--lg">Xem dự án</a>
+      </div>
+      <div class="hero__stats reveal">
+        <div class="stat">
+          <span class="stat__num" data-target="150">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Dự án hoàn thành</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-target="80">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Khách hàng tin tưởng</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__num" data-target="5">0</span><span class="stat__plus">x</span>
+          <span class="stat__label">ROI trung bình</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Cuộn xuống</span>
+      <div class="scroll-indicator"><div class="scroll-dot"></div></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MARQUEE
+  ============================================================ -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Social Media</span><span class="sep">✦</span>
+      <span>Video Production</span><span class="sep">✦</span>
+      <span>Branding</span><span class="sep">✦</span>
+      <span>Performance Ads</span><span class="sep">✦</span>
+      <span>Content Strategy</span><span class="sep">✦</span>
+      <span>SEO</span><span class="sep">✦</span>
+      <span>KOL / Influencer</span><span class="sep">✦</span>
+      <span>Social Media</span><span class="sep">✦</span>
+      <span>Video Production</span><span class="sep">✦</span>
+      <span>Branding</span><span class="sep">✦</span>
+      <span>Performance Ads</span><span class="sep">✦</span>
+      <span>Content Strategy</span><span class="sep">✦</span>
+      <span>SEO</span><span class="sep">✦</span>
+      <span>KOL / Influencer</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual reveal">
+          <div class="about__card-stack">
+            <div class="about-card about-card--back"></div>
+            <div class="about-card about-card--main">
+              <div class="about-card__icon">⚡</div>
+              <div class="about-card__label">Creative + Data</div>
+              <div class="about-card__desc">Sáng tạo thuần túy gặp tư duy dữ liệu</div>
+            </div>
+            <div class="about-card about-card--badge">
+              <span>🏆</span> Top Agency<br/>Đà Nẵng
+            </div>
+          </div>
+        </div>
+        <div class="about__text">
+          <div class="section-tag reveal">Về Viral Studio</div>
+          <h2 class="section-title reveal">
+            Agency sáng tạo<br />
+            <span class="text-gradient">không giới hạn</span>
+          </h2>
+          <p class="about__desc reveal">
+            Viral Studio là agency digital tại Đà Nẵng chuyên xây dựng và phát triển
+            thương hiệu trên môi trường số. Chúng tôi tin rằng mọi thương hiệu đều có
+            tiềm năng viral — và sứ mệnh của chúng tôi là khai phá tiềm năng đó.
+          </p>
+          <p class="about__desc reveal">
+            Đội ngũ gồm những chuyên gia trẻ, năng động với tư duy sáng tạo không ngừng
+            và nền tảng dữ liệu vững chắc, sẵn sàng đồng hành cùng doanh nghiệp bạn
+            trên hành trình chinh phục thị trường digital.
+          </p>
+          <div class="about__features reveal">
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Chiến lược dựa trên dữ liệu thực</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Nội dung sáng tạo, độc bản</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Báo cáo minh bạch, hiệu quả đo lường được</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon">✦</span>
+              <span>Hỗ trợ 24/7, phản hồi nhanh</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SERVICES
+  ============================================================ -->
+  <section class="services section" id="services">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Dịch vụ</div>
+        <h2 class="section-title reveal">
+          Mọi thứ bạn cần để<br />
+          <span class="text-gradient">bứt phá số</span>
+        </h2>
+        <p class="section-desc reveal">
+          Giải pháp toàn diện từ ý tưởng đến hiệu quả — được thiết kế riêng cho từng doanh nghiệp.
+        </p>
+      </div>
+      <div class="services__grid">
+
+        <div class="service-card reveal" data-index="0">
+          <div class="service-card__num">01</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="22" stroke="url(#g1)" stroke-width="2"/><path d="M16 28c0 0 2-8 8-8s8 8 8 8" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round"/><circle cx="24" cy="18" r="3" fill="url(#g1)"/><defs><linearGradient id="g1" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-card__title">Social Media Marketing</h3>
+          <p class="service-card__desc">
+            Xây dựng cộng đồng, tăng tương tác và phát triển thương hiệu trên Facebook,
+            Instagram, TikTok, YouTube một cách bền vững và hiệu quả.
+          </p>
+          <ul class="service-card__list">
+            <li>Quản lý fanpage / kênh</li>
+            <li>Lên kế hoạch nội dung</li>
+            <li>Community management</li>
+            <li>KOL / Influencer marketing</li>
+          </ul>
+          <div class="service-card__arrow">→</div>
+        </div>
+
+        <div class="service-card reveal" data-index="1">
+          <div class="service-card__num">02</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><rect x="4" y="10" width="40" height="28" rx="4" stroke="url(#g2)" stroke-width="2"/><path d="M20 18l10 6-10 6V18z" fill="url(#g2)"/><defs><linearGradient id="g2" x1="4" y1="10" x2="44" y2="38" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-card__title">Content & Video Production</h3>
+          <p class="service-card__desc">
+            Sản xuất nội dung sáng tạo từ copywriting, thiết kế đồ họa đến video quảng
+            cáo chuyên nghiệp — kể câu chuyện thương hiệu theo cách cuốn hút nhất.
+          </p>
+          <ul class="service-card__list">
+            <li>TVC &amp; video quảng cáo</li>
+            <li>Short-form content (Reels / TikTok)</li>
+            <li>Photography thương mại</li>
+            <li>Motion graphics &amp; animation</li>
+          </ul>
+          <div class="service-card__arrow">→</div>
+        </div>
+
+        <div class="service-card reveal" data-index="2">
+          <div class="service-card__num">03</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M24 6l4 12h12l-10 7 4 12-10-7-10 7 4-12L8 18h12z" stroke="url(#g3)" stroke-width="2" stroke-linejoin="round"/><defs><linearGradient id="g3" x1="8" y1="6" x2="40" y2="42" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-card__title">Branding & Design</h3>
+          <p class="service-card__desc">
+            Xây dựng bộ nhận diện thương hiệu toàn diện — từ logo, màu sắc, typography
+            đến brand guideline giúp thương hiệu nhất quán và chuyên nghiệp.
+          </p>
+          <ul class="service-card__list">
+            <li>Logo &amp; brand identity</li>
+            <li>Brand guideline</li>
+            <li>Thiết kế ấn phẩm marketing</li>
+            <li>UI/UX &amp; landing page</li>
+          </ul>
+          <div class="service-card__arrow">→</div>
+        </div>
+
+        <div class="service-card reveal" data-index="3">
+          <div class="service-card__num">04</div>
+          <div class="service-card__icon">
+            <svg viewBox="0 0 48 48" fill="none"><path d="M8 36l10-12 8 8 6-10 8 14" stroke="url(#g4)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="38" cy="12" r="6" stroke="url(#g4)" stroke-width="2"/><path d="M36 12h4M38 10v4" stroke="url(#g4)" stroke-width="1.5" stroke-linecap="round"/><defs><linearGradient id="g4" x1="8" y1="8" x2="40" y2="40" gradientUnits="userSpaceOnUse"><stop stop-color="#a855f7"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs></svg>
+          </div>
+          <h3 class="service-card__title">SEO / Ads / Performance</h3>
+          <p class="service-card__desc">
+            Tối ưu hiệu suất quảng cáo, tăng thứ hạng tìm kiếm và đo lường ROI rõ ràng
+            — đảm bảo mỗi đồng ngân sách marketing đều sinh lời.
+          </p>
+          <ul class="service-card__list">
+            <li>Google Ads &amp; Meta Ads</li>
+            <li>SEO On-page &amp; Off-page</li>
+            <li>Conversion rate optimization</li>
+            <li>Analytics &amp; báo cáo</li>
+          </ul>
+          <div class="service-card__arrow">→</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WHY US
+  ============================================================ -->
+  <section class="why section">
+    <div class="why__bg">
+      <div class="glow glow--center"></div>
+    </div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Tại sao chọn chúng tôi</div>
+        <h2 class="section-title reveal">
+          Hơn cả một agency —<br />
+          <span class="text-gradient">đối tác tăng trưởng</span>
+        </h2>
+      </div>
+      <div class="why__grid">
+        <div class="why-item reveal">
+          <div class="why-item__icon">🎯</div>
+          <h3>Chiến lược tùy chỉnh</h3>
+          <p>Không áp dụng công thức chung. Mỗi chiến lược được xây dựng riêng cho từng thương hiệu và mục tiêu.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__icon">📊</div>
+          <h3>Dữ liệu thực, kết quả thực</h3>
+          <p>Mọi quyết định đều dựa trên data. Báo cáo minh bạch, hiệu quả đo lường được bằng con số cụ thể.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__icon">⚡</div>
+          <h3>Phản ứng nhanh</h3>
+          <p>Xu hướng thay đổi nhanh, chúng tôi nhanh hơn. Nội dung trend được triển khai trong vòng 24 giờ.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__icon">🤝</div>
+          <h3>Đồng hành dài hạn</h3>
+          <p>Chúng tôi không chỉ hoàn thành dự án — chúng tôi cam kết tăng trưởng cùng doanh nghiệp bạn.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__icon">🎨</div>
+          <h3>Sáng tạo không ngừng</h3>
+          <p>Đội ngũ sáng tạo với tư duy mới mẻ, luôn tạo ra nội dung fresh và khác biệt so với đối thủ.</p>
+        </div>
+        <div class="why-item reveal">
+          <div class="why-item__icon">💎</div>
+          <h3>Chất lượng cao cấp</h3>
+          <p>Chuẩn sản xuất chuyên nghiệp từ concept đến thành phẩm — xứng đáng với từng đồng đầu tư.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       WORKS / PORTFOLIO
+  ============================================================ -->
+  <section class="works section" id="works">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Dự án tiêu biểu</div>
+        <h2 class="section-title reveal">
+          Những <span class="text-gradient">chiến dịch</span><br />
+          chúng tôi tự hào
+        </h2>
+      </div>
+      <div class="works__grid">
+        <div class="work-card reveal work-card--large">
+          <div class="work-card__thumb" style="background: linear-gradient(135deg, #1a0533 0%, #4c1d95 50%, #7c3aed 100%);">
+            <div class="work-thumb-content">
+              <div class="work-icon">📱</div>
+              <div class="work-metrics">
+                <span class="metric">+320% Reach</span>
+                <span class="metric">2.4M Views</span>
+              </div>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-tag">Social Media</span>
+            <h3>Chiến dịch Brand Awareness F&B</h3>
+            <p>Tăng nhận diện thương hiệu chuỗi nhà hàng tại Đà Nẵng với chiến lược nội dung UGC và influencer.</p>
+          </div>
+        </div>
+        <div class="work-card reveal">
+          <div class="work-card__thumb" style="background: linear-gradient(135deg, #0c1a3a 0%, #1e3a8a 50%, #3b82f6 100%);">
+            <div class="work-thumb-content">
+              <div class="work-icon">🎬</div>
+              <div class="work-metrics">
+                <span class="metric">1.8M Views</span>
+              </div>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-tag">Video Production</span>
+            <h3>TVC Ra mắt sản phẩm mới</h3>
+            <p>Video quảng cáo viral cho thương hiệu thời trang địa phương.</p>
+          </div>
+        </div>
+        <div class="work-card reveal">
+          <div class="work-card__thumb" style="background: linear-gradient(135deg, #1a1a0c 0%, #713f12 50%, #d97706 100%);">
+            <div class="work-thumb-content">
+              <div class="work-icon">⭐</div>
+              <div class="work-metrics">
+                <span class="metric">ROAS 8x</span>
+              </div>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-tag">Performance Ads</span>
+            <h3>Campaign E-commerce ROAS 8x</h3>
+            <p>Tối ưu quảng cáo Meta & Google cho thương hiệu thương mại điện tử.</p>
+          </div>
+        </div>
+        <div class="work-card reveal">
+          <div class="work-card__thumb" style="background: linear-gradient(135deg, #0c2a1a 0%, #065f46 50%, #10b981 100%);">
+            <div class="work-thumb-content">
+              <div class="work-icon">✦</div>
+              <div class="work-metrics">
+                <span class="metric">Full Rebrand</span>
+              </div>
+            </div>
+          </div>
+          <div class="work-card__info">
+            <span class="work-tag">Branding</span>
+            <h3>Rebranding Doanh nghiệp Logistics</h3>
+            <p>Xây dựng lại toàn bộ nhận diện thương hiệu cho doanh nghiệp vận tải.</p>
+          </div>
+        </div>
+      </div>
+      <div class="works__cta reveal">
+        <a href="#contact" class="btn btn--primary">Tôi muốn dự án như thế này →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       PROCESS
+  ============================================================ -->
+  <section class="process section" id="process">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Quy trình</div>
+        <h2 class="section-title reveal">
+          Từ ý tưởng đến<br />
+          <span class="text-gradient">kết quả thực</span>
+        </h2>
+      </div>
+      <div class="process__steps">
+        <div class="process-step reveal">
+          <div class="process-step__num">01</div>
+          <div class="process-step__content">
+            <h3>Khám phá & Phân tích</h3>
+            <p>Hiểu sâu về doanh nghiệp, đối thủ cạnh tranh, và đối tượng mục tiêu để xây dựng nền tảng chiến lược vững chắc.</p>
+          </div>
+          <div class="process-step__line"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-step__num">02</div>
+          <div class="process-step__content">
+            <h3>Chiến lược & Lên kế hoạch</h3>
+            <p>Xây dựng lộ trình chi tiết: kênh triển khai, ngân sách, timeline và KPI cụ thể để đạt mục tiêu.</p>
+          </div>
+          <div class="process-step__line"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-step__num">03</div>
+          <div class="process-step__content">
+            <h3>Sáng tạo & Sản xuất</h3>
+            <p>Đội ngũ creative triển khai nội dung, thiết kế và video với chất lượng cao cấp theo đúng chiến lược.</p>
+          </div>
+          <div class="process-step__line"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-step__num">04</div>
+          <div class="process-step__content">
+            <h3>Triển khai & Tối ưu</h3>
+            <p>Đăng tải và quản lý chiến dịch theo thời gian thực, liên tục tối ưu để đạt hiệu quả cao nhất.</p>
+          </div>
+          <div class="process-step__line"></div>
+        </div>
+        <div class="process-step reveal">
+          <div class="process-step__num">05</div>
+          <div class="process-step__content">
+            <h3>Báo cáo & Tăng trưởng</h3>
+            <p>Báo cáo hiệu suất minh bạch, đúc kết insight và lên kế hoạch giai đoạn tiếp theo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section class="testimonials section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag reveal">Khách hàng nói gì</div>
+        <h2 class="section-title reveal">
+          Kết quả từ những<br />
+          <span class="text-gradient">đối tác tin tưởng</span>
+        </h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testi-card reveal">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__text">"Viral Studio đã giúp thương hiệu chúng tôi tăng trưởng vượt bậc trên mạng xã hội. Từ con số 0, fanpage hiện đã có hơn 50K followers và tỷ lệ tương tác luôn dẫn đầu ngành."</p>
+          <div class="testi-card__author">
+            <div class="testi-avatar">NT</div>
+            <div>
+              <div class="testi-name">Nguyễn Thảo</div>
+              <div class="testi-role">CEO – Chuỗi F&B Đà Nẵng</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__text">"Team rất chuyên nghiệp, sáng tạo và phản hồi cực nhanh. Video quảng cáo họ làm cho chúng tôi đã đạt hơn 1 triệu view chỉ trong 3 ngày đầu ra mắt."</p>
+          <div class="testi-card__author">
+            <div class="testi-avatar">MH</div>
+            <div>
+              <div class="testi-name">Minh Hoàng</div>
+              <div class="testi-role">Founder – Thương hiệu thời trang local</div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card reveal">
+          <div class="testi-card__stars">★★★★★</div>
+          <p class="testi-card__text">"ROAS của chúng tôi tăng từ 2x lên 8x sau khi làm việc với Viral Studio. Họ không chỉ chạy ads mà thực sự hiểu bài toán kinh doanh của chúng tôi."</p>
+          <div class="testi-card__author">
+            <div class="testi-avatar">PL</div>
+            <div>
+              <div class="testi-name">Phương Linh</div>
+              <div class="testi-role">Marketing Director – E-commerce</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section class="contact section" id="contact">
+    <div class="contact__bg">
+      <div class="glow glow--purple"></div>
+      <div class="glow glow--pink-r"></div>
+    </div>
+    <div class="container">
+      <div class="contact__grid">
+        <div class="contact__info">
+          <div class="section-tag reveal">Liên hệ</div>
+          <h2 class="section-title reveal">
+            Sẵn sàng để<br />
+            <span class="text-gradient">bùng nổ?</span>
+          </h2>
+          <p class="contact__desc reveal">
+            Hãy để chúng tôi lắng nghe câu chuyện của bạn. Tư vấn miễn phí,
+            không ràng buộc — chỉ cần chia sẻ mục tiêu, chúng tôi lo phần còn lại.
+          </p>
+          <div class="contact__details reveal">
+            <a class="contact-item" href="https://maps.google.com/?q=Lô+04+khu+B2/3+Khu+đô+thị+Hòa+Quý+Ngũ+Hành+Sơn+Đà+Nẵng" target="_blank" rel="noopener">
+              <div class="contact-item__icon">📍</div>
+              <div>
+                <div class="contact-item__label">Địa chỉ</div>
+                <div class="contact-item__value">Lô 04, khu B2/3, KĐT Hòa Quý<br/>Ngũ Hành Sơn, Đà Nẵng 550000</div>
+              </div>
+            </a>
+            <a class="contact-item" href="tel:0328696716">
+              <div class="contact-item__icon">📞</div>
+              <div>
+                <div class="contact-item__label">Hotline</div>
+                <div class="contact-item__value">0328 696 716</div>
+              </div>
+            </a>
+            <a class="contact-item" href="https://zalo.me/0935138163" target="_blank" rel="noopener">
+              <div class="contact-item__icon">💬</div>
+              <div>
+                <div class="contact-item__label">Zalo</div>
+                <div class="contact-item__value">0935 138 163</div>
+              </div>
+            </a>
+            <a class="contact-item" href="mailto:info@viralstudio.com">
+              <div class="contact-item__icon">✉️</div>
+              <div>
+                <div class="contact-item__label">Email</div>
+                <div class="contact-item__value">info@viralstudio.com</div>
+              </div>
+            </a>
+          </div>
+        </div>
+        <div class="contact__form reveal">
+          <form class="form" id="contactForm" onsubmit="handleSubmit(event)">
+            <h3 class="form__title">Gửi tin nhắn cho chúng tôi</h3>
+            <div class="form__row">
+              <div class="form__group">
+                <label>Họ và tên *</label>
+                <input type="text" placeholder="Nguyễn Văn A" required />
+              </div>
+              <div class="form__group">
+                <label>Số điện thoại *</label>
+                <input type="tel" placeholder="0901 234 567" required />
+              </div>
+            </div>
+            <div class="form__group">
+              <label>Email</label>
+              <input type="email" placeholder="example@email.com" />
+            </div>
+            <div class="form__group">
+              <label>Dịch vụ quan tâm</label>
+              <select>
+                <option value="">-- Chọn dịch vụ --</option>
+                <option>Social Media Marketing</option>
+                <option>Content & Video Production</option>
+                <option>Branding & Design</option>
+                <option>SEO / Ads / Performance</option>
+                <option>Gói tổng thể</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label>Nội dung *</label>
+              <textarea rows="4" placeholder="Mô tả ngắn về doanh nghiệp và mục tiêu của bạn..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Gửi yêu cầu tư vấn ✦
+            </button>
+          </form>
+          <div class="form__success" id="formSuccess" style="display:none">
+            <div class="success-icon">✓</div>
+            <h3>Đã nhận được yêu cầu!</h3>
+            <p>Chúng tôi sẽ liên hệ với bạn trong vòng 24 giờ làm việc.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#hero" class="nav__logo">
+            <span class="logo-viral">Viral</span><span class="logo-studio">Studio</span>
+          </a>
+          <p>Agency sáng tạo nội dung số tại Đà Nẵng — biến thương hiệu thành hiện tượng viral.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Facebook" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Instagram" class="social-link">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok" class="social-link">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.78a4.85 4.85 0 01-1.01-.09z"/></svg>
+            </a>
+            <a href="https://zalo.me/0935138163" aria-label="Zalo" class="social-link" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V10h2v6zm4 0h-2v-3.5c0-.83-.67-1.5-1.5-1.5S10 11.67 10 12.5V16H8v-6h2v.92c.52-.62 1.28-1.02 2.12-1.02C13.71 9.9 15 11.19 15 12.86V16z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__nav">
+          <div class="footer__col">
+            <h4>Dịch vụ</h4>
+            <ul>
+              <li><a href="#services">Social Media Marketing</a></li>
+              <li><a href="#services">Content & Video Production</a></li>
+              <li><a href="#services">Branding & Design</a></li>
+              <li><a href="#services">SEO / Ads / Performance</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Công ty</h4>
+            <ul>
+              <li><a href="#about">Về chúng tôi</a></li>
+              <li><a href="#works">Dự án</a></li>
+              <li><a href="#process">Quy trình</a></li>
+              <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Liên hệ</h4>
+            <ul>
+              <li><a href="tel:0328696716">0328 696 716</a></li>
+              <li><a href="https://zalo.me/0935138163">Zalo: 0935 138 163</a></li>
+              <li><a href="mailto:info@viralstudio.com">info@viralstudio.com</a></li>
+              <li>Ngũ Hành Sơn, Đà Nẵng</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2024 Viral Studio. All rights reserved.</p>
+        <p>Made with ♥ in Đà Nẵng</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating CTA -->
+  <div class="floating-cta" id="floatingCta">
+    <a href="https://zalo.me/0935138163" target="_blank" rel="noopener" class="floating-btn floating-btn--zalo" title="Chat Zalo">
+      <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="20" fill="#0068FF"/><text x="50%" y="55%" dominant-baseline="middle" text-anchor="middle" fill="white" font-weight="bold" font-size="13" font-family="Arial">Z</text></svg>
+    </a>
+    <a href="tel:0328696716" class="floating-btn floating-btn--phone" title="Gọi ngay">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
